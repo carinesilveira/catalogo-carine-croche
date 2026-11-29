@@ -12,7 +12,7 @@ App.models.Galeria = {
     { categoria: 'sousplat', imagem: 'assets/img/americano-tulipa-varias.jpg',  alt: 'Americano Tulipas', preco: 'R$ 30,00' },
     { categoria: 'sousplat', imagem: 'assets/img/buque.jpg',                    alt: 'Buquê/Americano', preco: 'R$ 40,00' },
     { categoria: 'sousplat', imagem: 'assets/img/americano-olho-grego.jpg',     alt: 'Americano Olho Grego', preco: 'R$ 30,00' },
-    { categoria: 'souplast', imagem: 'assets/img/americano-tradicional2.jpg'    alt: 'Americano Tradicional' preco: 'R$ 30,00' },
+    { categoria: 'souplast', imagem: 'assets/img/americano-tradicional2.jpg',   alt: 'Americano Tradicional', preco: 'R$ 30,00' },
 
     // Jogos de Cozinha / Passadeira
     { categoria: 'cozinha', imagem: 'assets/img/Jogo-cozinha-florescer.jpg',    alt: 'Jogo de cozinha florescer', preco: 'R$ 140,00' },
