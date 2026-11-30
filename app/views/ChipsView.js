@@ -17,7 +17,7 @@ App.views.Chips = {
       b.setAttribute('aria-pressed', ativo ? 'true' : 'false');
       // mantém o botão ativo visível quando a lista de botões rola de lado
       if (ativo && b.scrollIntoView) {
-        container.scrollTo({ left: b.offsetLeft - 20, behavior: 'smooth' });
+        container.scrollTo({ left: Math.max(0, b.offsetLeft - container.offsetLeft - 20), behavior: 'smooth' });
       }
     });
   }
