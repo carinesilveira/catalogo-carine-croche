@@ -40,8 +40,10 @@ App.models.Galeria = {
     { categoria: 'papel', imagem: 'assets/img/porta-papel-higienico.jpg',       alt: 'Porta papel higiênico em crochê', preco: 'R$ 25,00' },
 
     // Bandana canina
-    { categoria: 'bandana', imagem: 'assets/img/bandana-canina-lilas.jpg',      alt: 'Bandana canina em crochê com flor', preco: 'R$ 7,00' },
-    { categoria: 'bandana', imagem: 'assets/img/bandana-canina-verde.jpg',      alt: 'Bandana canina em crochê', preco: 'R$ 7,00' },
+    { categoria: 'bandana', imagem: 'assets/img/bandana-canina-lilas.jpg',          alt: 'Bandana canina em crochê com flor', preco: 'R$ 7,00' },
+    { categoria: 'bandana', imagem: 'assets/img/bandana-canina-verde.jpg',          alt: 'Bandana canina em crochê', preco: 'R$ 7,00' },
+    { categoria: 'bandana', imagem: 'assets/img/bandana-canina-natal-G.jpg',        alt: 'Bandana canina natalina G', preco: 'R$ 10,00' },
+    { categoria: 'bandana', imagem: 'assets/img/bandana-canina-verde-marrom-G.jpg', alt: 'Bandana canina camuflada G', preco: 'R$ 10,00' },
 
     // Marca página
     { categoria: 'marcapagina', imagem: 'assets/img/marca-pagina.jpg',          alt: 'Marca páginas e chaveirinhos em crochê', preco: 'R$ 7,00' }
