@@ -35,6 +35,7 @@ App.models.Galeria = {
 
     // Caminho de mesa
     { categoria: 'caminho', imagem: 'assets/img/caminhos-de-mesa.jpg',          alt: 'Caminho de mesa de quadrados em degradê', preco: 'R$ 75,00' },
+    { categoria: 'caminho', imagem: 'assets/img/caminhos-de-mesa-natalino.jpg', alt: 'Caminho de mesa Natalino', preco: 'R$ 230,00' },
 
     // Porta papel higiênico
     { categoria: 'papel', imagem: 'assets/img/porta-papel-higienico.jpg',       alt: 'Porta papel higiênico em crochê', preco: 'R$ 25,00' },
